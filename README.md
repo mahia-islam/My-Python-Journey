@@ -27,7 +27,11 @@ I am passionate about leveraging my mathematical background in **Information Tec
 *This section tracks my daily progress as I transition from Pure Mathematics to Intelligent Systems.*
 
 **July 29, 2026:** 🚀 Started my Python journey! Installed Anaconda on my MacBook Pro and wrote my first `hello_world.py`.
+
 **August 1, 2026:** 🐍 Practiced Python variables and data types. Successfully uploaded `variable_practice.py`. 
+
 **August 2, 2026:** 📐 Applied mathematical logic to code. Created `basic_math.py` to calculate the Area of a Circle and basic arithmetic operations.
+
 **Current Focus:** 📚 Reading introductory papers on **Optimization** and **Computer Vision** from Tokushima University labs.
+
 **Next Goal:** 🛠️ Exploring `NumPy` to handle Matrix operations, bridging the gap between my Math background and AI. 
