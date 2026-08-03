@@ -14,7 +14,7 @@ def tensor_demo():
     [3 , 4]
   ]
   print(f"Scalar Value:{scalar_val}")
-  print(f"Vector (Rank 1):{vector data}")
+  print(f"Vector (Rank 1):{vector_data}")
   print(f"Matrix (Rank 2):")
   for row in matrix_data:
     print(row)
@@ -22,6 +22,6 @@ def tensor_demo():
 
 # Concept: In Deep Learning, images are Rank 3 Tensors (Height, Width, Channels)
 print("\nNext step: Applying Tensor transformations to Image Processing.")
-if__name__ == "__main__":
-tensor_demo()
+if __name__ == "__main__":
+     tensor_demo()
   
