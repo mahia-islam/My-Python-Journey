@@ -32,6 +32,8 @@ I am passionate about leveraging my mathematical background in **Information Tec
 
 **August 2, 2026:** 📐 Applied mathematical logic to code. Created `basic_math.py` to calculate the Area of a Circle and basic arithmetic operations.
 
+**August 3, 2026:** 🧠 Deepened my understanding of Tensors. Successfully implemented `tensor_basics.py`, implementing  my mathematical background in Tensor Analysis to AI data structures.
+
 **Current Focus:** 📚 Reading introductory papers on **Optimization** and **Computer Vision** from Tokushima University labs.
 
 **Next Goal:** 🛠️ Exploring `NumPy` to handle Matrix operations, bridging the gap between my Math background and AI. 
