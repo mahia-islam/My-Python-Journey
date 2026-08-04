@@ -14,7 +14,7 @@ I am passionate about leveraging my mathematical background in **Information Tec
 ### 📈 Current Focus & Progress
  *  🐍 **Programming:** Implementing **Mathematical Logic** and **Optimization Algorithms** in Python.
  *  🛠️ **Foundations:** Deepening knowledge in **Tensor Analysis** and **Computational Methods** for Intelligent Systems.
-  * 🔬 **Research:** Reviewing academic literature on **Image Processing** and **Algorithmic Efficiency** to                   **synthesize** Mathematics with AI.
+  * 🔬 **Research:** Reviewing academic literature on **Image Processing** and **Algorithmic Efficiency** to                   **synthesize** Math & AI.
   * 🗣️ **Language:** Actively studying Japanese (**JLPT N3** preparation) for effective academic collaboration. 
 
 ### 💬 Favorite Quote
