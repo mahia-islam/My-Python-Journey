@@ -34,6 +34,8 @@ I am passionate about leveraging my mathematical background in **Information Tec
 
 **August 3, 2026:** 🧠 Deepened my understanding of Tensors. Successfully implemented `tensor_basics.py`, implementing  my mathematical background in Tensor Analysis to AI data structures.
 
+**August 4, 2026:** 📈 Advanced to Multivariable Gradient Descent. Successfully implemented an optimization model using NumPy to understand how linear algebra powers machine learning convergence. Documented the process in `gradient_descent.ipynb`.
+
 **Current Focus:** 📚 Reading introductory papers on **Optimization** and **Computer Vision** from Tokushima University labs.
 
 **Next Goal:** 🛠️ Exploring `NumPy` to handle Matrix operations, bridging the gap between my Math background and AI. 
