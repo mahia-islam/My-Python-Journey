@@ -37,7 +37,7 @@ I am passionate about leveraging my mathematical background in **Information Tec
 
 **August 4, 2026:** 📈 Advanced to Multivariable Gradient Descent. Successfully implemented an optimization model using NumPy to understand how linear algebra powers machine learning convergence. Documented the process in `gradient_descent.ipynb`.
 
-August 9, 2026: 📓 Created comprehensive study notes on Python Variables . Practiced Markdown tables and code blocks in Jupyter Notebook.
+August 9, 2026: 📓 Created comprehensive study notes on Python Variables. Practiced Markdown tables and code blocks in Jupyter Notebook.
 
 **Current Focus:** 📚 Reading introductory papers on **Optimization** and **Computer Vision** from Tokushima University labs.
 
