@@ -1,10 +1,9 @@
 
-# Mahia Islam | Mathematics & Intelligent Systems
-**Research Journey at Tokushima University, Japan 🇯🇵**
+# Mahia Islam | Mathematics & Intelligent Systems Research Portfolio
+**Bridging Mathematical Rigor with Computational Logic | Based in Japan 🇯🇵**
 
 ### 📌 About Me
-Hi there! 👋 I am a Mathematics graduate based in Tokushima, Japan. 
-I am passionate about leveraging my mathematical background in **Information Technology**, **Intelligent Systems**, and **AI** to prepare for graduate-level research.
+Hi there! 👋 I am a **Mathematics graduate (M.Sc.)** passionate about the intersection of pure mathematics and intelligent systems. My mission is to translate rigorous mathematical frameworks—like **Tensor Analysis and Optimization**—into efficient computational solutions. I am currently documenting my transition into AI and Python development to bridge the gap between theory and implementation. While I am actively seeking to join a research lab in Japan as a **Research Student** to contribute to academic breakthroughs, I am equally committed to applying my analytical expertise to solve complex challenges in **advanced R&D environments**. My journey is defined by a commitment to lifelong learning and a long-term vision for **doctoral research (Ph.D.)**.
 
 ### 🔬 Research Interest
 * 📐 **Mathematical Optimization & Algorithm Design**
